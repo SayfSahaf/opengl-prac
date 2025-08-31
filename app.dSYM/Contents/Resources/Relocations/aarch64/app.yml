@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/saysah/graphics_programming/opngl/app'
+relocations:     []
+...
